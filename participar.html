@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clubes da Camélia | Camélia Café</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;background-color:#ffe9e9;background-image:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiB2aWV3Qm94PSIwIDAgMTgwIDE4MCI+CiAgPGcgb3BhY2l0eT0iLjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzIgMzIpIHJvdGF0ZSgtMzIpIiBmaWxsPSIjOWI2ODQ1IiBzdHJva2U9IiM4MDUxMmYiIHN0cm9rZS13aWR0aD0iMS41Ij48ZWxsaXBzZSByeD0iOCIgcnk9IjE0Ii8+PHBhdGggZD0iTS0xLTExQzQtNSA0IDUgMCAxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFkMGE2IiBzdHJva2Utd2lkdGg9IjIiLz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjggNDIpIiBzdHJva2U9IiM5YjcwNGIiIHN0cm9rZS13aWR0aD0iMS41Ij48Y2lyY2xlIHI9IjE1IiBmaWxsPSIjZDVhZTdlIi8+PGcgZmlsbD0iIzc0NDYyYiIgc3Ryb2tlPSJub25lIj48Y2lyY2xlIGN4PSItNiIgY3k9Ii01IiByPSIyIi8+PGNpcmNsZSBjeD0iNCIgY3k9Ii04IiByPSIxLjgiLz48Y2lyY2xlIGN4PSI3IiBjeT0iMSIgcj0iMiIvPjxjaXJjbGUgY3g9Ii0zIiBjeT0iNyIgcj0iMS44Ii8+PGNpcmNsZSBjeD0iLTkiIGN5PSIzIiByPSIxLjUiLz48L2c+PC9nPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDcgMTIyKSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGU2MDQwIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0tMTMtMmgyNHYxMmE5IDkgMCAwIDEtOSA5aC02YTkgOSAwIDAgMS05LTl6IiBmaWxsPSIjZWZkNGI1Ii8+PHBhdGggZD0iTTExIDFoNWE1IDUgMCAwIDEgMCAxMGgtNU0tMTUgMjFoMzRNLTYtN2MtNC00IDMtNSAwLTEwTTMtN2MtNC00IDMtNSAwLTEwIi8+PC9nPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMxIDEzMykgcm90YXRlKC0xNCkiIHN0cm9rZT0iIzliNzA0YiIgc3Ryb2tlLXdpZHRoPSIxLjUiPjxjaXJjbGUgcj0iMTMiIGZpbGw9IiNkNWFlN2UiLz48ZyBmaWxsPSIjNzQ0NjJiIiBzdHJva2U9Im5vbmUiPjxjaXJjbGUgY3g9Ii00IiBjeT0iLTUiIHI9IjEuOCIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMyIgcj0iMiIvPjxjaXJjbGUgY3g9IjEiIGN5PSI1IiByPSIxLjgiLz48Y2lyY2xlIGN4PSItNyIgY3k9IjQiIHI9IjEuNCIvPjwvZz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4MyA4OCkgcm90YXRlKDI4KSIgZmlsbD0iIzliNjg0NSIgc3Ryb2tlPSIjODA1MTJmIiBzdHJva2Utd2lkdGg9IjEuNSI+PGVsbGlwc2Ugcng9IjciIHJ5PSIxMiIvPjxwYXRoIGQ9Ik0tMS05QzMtNCAzIDQgMCA5IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWQwYTYiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz4KICA8L2c+Cjwvc3ZnPg==');background-size:180px 180px;color:#3b2a1c;font:17px/1.6 Arial,sans-serif}
+    main{width:min(100%,760px);padding:clamp(24px,5vw,48px);background:rgba(255,246,240,.97);border:2px solid #a89272;border-radius:26px;box-shadow:0 16px 44px rgba(65,43,26,.14)}
+    main[hidden]{display:none}
+    .brand{margin:0 0 8px;color:#7d4d2e;font:700 16px/1.3 Georgia,serif;letter-spacing:.08em;text-align:center;text-transform:uppercase}
+    h1{margin:0 0 14px;color:#4a3526;font:700 clamp(30px,6vw,46px)/1.15 Georgia,serif;text-align:center}
+    .lead{margin:0 auto 24px;max-width:620px;text-align:center}
+    .details{margin:26px 0;padding:22px 24px;background:#f8e8dc;border:1px solid #d5bba0;border-radius:18px}
+    .details h2{margin:0 0 10px;color:#70482c;font:700 22px/1.25 Georgia,serif}
+    .details ul{margin:0;padding-left:22px}
+    .details li+li{margin-top:8px}
+    .form-title{margin:30px 0 8px;font:700 25px/1.25 Georgia,serif;color:#4a3526}
+    .required-note{margin:0 0 20px;font-size:14px;color:#6b5b4e}
+    .field{margin:20px 0}
+    .field>label,.field legend{display:block;margin:0 0 8px;font-weight:700;color:#4a3526}
+    .field input[type=text],.field input[type=tel],.field textarea{width:100%;min-height:48px;padding:11px 13px;border:1.5px solid #b99b7d;border-radius:10px;background:#fffdfa;color:#3b2a1c;font:inherit}
+    .field textarea{min-height:120px;resize:vertical}
+    .field input:focus-visible,.field textarea:focus-visible,.field input[type=radio]:focus-visible,.field input[type=checkbox]:focus-visible{outline:3px solid rgba(208,117,143,.55);outline-offset:2px}
+    fieldset.field{padding:0;border:0}
+    .option{display:flex;align-items:flex-start;gap:10px;margin:10px 0;padding:11px 13px;background:#fffdfa;border:1px solid #e0cbbb;border-radius:11px;cursor:pointer}
+    .option input{margin:5px 0 0;accent-color:#895339}
+    .field-hint{margin:0 0 10px;color:#6b5b4e;font-size:14px}
+    .field-error{margin:8px 0 0;color:#9e342b;font-weight:700}
+    .note{margin:22px 0;padding:14px 16px;background:#fffaf5;border-left:4px solid #c48357;border-radius:8px;color:#5a4634;font-size:15px}
+    .actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:24px}
+    .wood-sign{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:13px 24px;border:3px solid #694326;border-radius:10px;background:repeating-linear-gradient(3deg,rgba(78,43,20,.12) 0 1px,transparent 1px 7px),linear-gradient(135deg,#a66f42,#c08a55 52%,#8c5b36);box-shadow:inset 0 2px 0 rgba(255,244,221,.35),0 6px 0 #694326;color:#fff8e9;font:700 18px/1.2 Georgia,serif;text-decoration:none;cursor:pointer}
+    .wood-sign:hover{filter:brightness(1.08);transform:translateY(-1px)}
+    .back{color:#70482c;font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+    .back:focus-visible,.wood-sign:focus-visible{outline:3px solid #4a3526;outline-offset:4px}
+    .footer-note{margin:20px 0 0;color:#6b5b4e;font-size:13px}
+    @media(max-width:520px){.details{padding:18px}.actions{align-items:stretch;flex-direction:column}.wood-sign{text-align:center}}
+  </style>
+</head>
+<body>
+  <main id="crochet-form" hidden>
+    <p class="brand">Camélia Café · Doces &amp; Cookies</p>
+    <h1>Clube do Crochê das Quintas-feiras 🧶</h1>
+    <p class="lead">Participar de um clube de crochê é uma excelente maneira de compartilhar sua paixão por essa arte enquanto aprende novas técnicas e faz amizade. Na cafeteria Camélia teremos um ambiente acolhedor e aconchegante, você poderá aprimorar suas habilidades, tendo acesso a novos padrões e dicas de receitas. Seja você iniciante ou veterano, esses encontros serão uma chance de relaxar e se conectar com pessoas que compartilham do mesmo interesse.</p>
+    <section class="details" aria-labelledby="crochet-details-title">
+      <h2 id="crochet-details-title">Antes de se inscrever</h2>
+      <ul>
+        <li>Usamos um grupo no Whatsapp para tirar dúvidas.</li>
+        <li>Os encontros sempre acontecem das 14h às 17h aqui na Camélia, e nos grupos combinamos as datas. Serão dois encontros mensais.</li>
+        <li>A taxa de participação mensal é de <strong>R$ 75,00</strong>, com materiais inclusos.</li>
+        <li>Entendemos que às vezes imprevistos acontecem, mas a <strong>ausência em dois encontros consecutivos leva à perda da vaga</strong>.</li>
+        <li>Com vagas disponíveis, te chamamos no WhatsApp para confirmar a tua participação 💕</li>
+      </ul>
+    </section>
+    <h2 class="form-title">Conte um pouquinho sobre você</h2>
+    <p class="required-note">* Campos obrigatórios</p>
+    <form id="crochet-signup">
+      <div class="field"><label for="crochet-name">📕 Qual seu nome? *</label><input id="crochet-name" name="entry.684282671" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="crochet-whatsapp">📗 Qual seu numero de WhatsApp? *</label><input id="crochet-whatsapp" name="entry.1834585948" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="field"><label for="crochet-instagram">📘 Qual seu @ no Instagram? *</label><input id="crochet-instagram" name="entry.1162512485" type="text" autocomplete="off" required></div>
+      <fieldset class="field"><legend>O que você gostaria de aprender? *</legend>
+        <label class="option"><input type="radio" name="entry.2094065239" value="Crochet" required><span>Crochet</span></label>
+        <label class="option"><input type="radio" name="entry.2094065239" value="Amigurumi" required><span>Amigurumi</span></label>
+        <label class="option"><input type="radio" name="entry.2094065239" value="Modelagem" required><span>Modelagem</span></label>
+      </fieldset>
+      <fieldset class="field"><legend>Fez a leitura das informações e concorda com os requisitos? *</legend><label class="option"><input type="radio" name="entry.345485322" value="Sim" required><span>Sim</span></label></fieldset>
+      <p class="note">Ao continuar, abriremos o formulário oficial do Google com suas respostas preenchidas. Confira tudo e toque em <strong>Enviar</strong> lá para concluir sua inscrição.</p>
+      <div class="actions"><button class="wood-sign" type="submit">Continuar para inscrição</button><a class="back" href="./index.html">Voltar ao site</a></div>
+    </form>
+    <p class="footer-note">Ao clicar em Continuar, seus dados serão enviados ao Google como respostas pré-preenchidas. A inscrição só será registrada quando você revisar e tocar em Enviar no formulário oficial.</p>
+  </main>
+
+  <main id="book-form" hidden>
+    <p class="brand">Camélia Café · Doces &amp; Cookies</p>
+    <h1>Clube do Livro 📚</h1>
+    <p class="lead">Oii! Tudo bem? Ficamos felizes com o teu interesse em participar dos nossos clubes! Temos dois ativos no momento e fazemos a seleção para entrar em cada um de acordo com os seus gostos.</p>
+    <section class="details" aria-labelledby="book-details-title">
+      <h2 id="book-details-title">Antes de se inscrever</h2>
+      <ul>
+        <li>Usamos grupos no Whatsapp para discutir quais serão os livros e assuntos dos encontros.</li>
+        <li>Os encontros sempre acontecem às 19h nos clubes de segunda e terça, e no clube de sábado às 10h, sempre aqui na Camélia. Nos grupos combinamos as datas.</li>
+        <li>Não há taxa de participação, somente é exigido o mínimo de <strong>R$ 20,00 em consumo</strong> durante os encontros.</li>
+        <li>Entendemos que às vezes imprevistos acontecem, mas a <strong>ausência em dois encontros consecutivos leva à perda da vaga</strong>.</li>
+        <li>Com vagas disponíveis, te chamamos no Insta para confirmar a tua participação 💕</li>
+      </ul>
+    </section>
+    <h2 class="form-title">Conte um pouquinho sobre você</h2>
+    <p class="required-note">* Campos obrigatórios</p>
+    <form id="book-signup">
+      <div class="field"><label for="book-name">📕 Seu nome *</label><input id="book-name" name="entry.402251577" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="book-instagram">📘 Seu @ no Instagram *</label><input id="book-instagram" name="entry.1590223368" type="text" autocomplete="off" required></div>
+      <div class="field"><label for="book-age">🎂 Sua idade *</label><textarea id="book-age" name="entry.2086236617" rows="2" required></textarea></div>
+      <div class="field"><label for="book-whatsapp">📗 Seu número do WhatsApp *</label><input id="book-whatsapp" name="entry.1493436249" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <fieldset class="field" id="book-genres" aria-required="true" aria-describedby="book-genre-hint book-genre-error">
+        <legend>📚 Com qual gênero você mais se identifica? *</legend>
+        <p class="field-hint" id="book-genre-hint">Marque uma ou mais opções.</p>
+        <label class="option"><input type="checkbox" name="entry.929427227" value="Suspense / Mistério / Terror"><span>Suspense / Mistério / Terror</span></label>
+        <label class="option"><input type="checkbox" name="entry.929427227" value="Quero me desafiar e ler gêneros diversos."><span>Quero me desafiar e ler gêneros diversos.</span></label>
+        <p class="field-error" id="book-genre-error" aria-live="polite" hidden>Escolha pelo menos uma opção.</p>
+      </fieldset>
+      <div class="field"><label for="book-reasons">Quais os motivos te levaram a querer fazer parte do clube do livro da Camélia? *</label><textarea id="book-reasons" name="entry.2126447684" rows="4" required></textarea></div>
+      <fieldset class="field"><legend>Fez a leitura das informações e concorda com os requisitos? *</legend><label class="option"><input type="radio" name="entry.872422332" value="Sim" required><span>Sim</span></label></fieldset>
+      <p class="note">Ao continuar, abriremos o formulário oficial do Google com suas respostas preenchidas. Confira tudo e toque em <strong>Enviar</strong> lá para concluir sua inscrição.</p>
+      <div class="actions"><button class="wood-sign" type="submit">Continuar para inscrição</button><a class="back" href="./index.html">Voltar ao site</a></div>
+    </form>
+    <p class="footer-note">Ao clicar em Continuar, seus dados serão enviados ao Google como respostas pré-preenchidas. A inscrição só será registrada quando você revisar e tocar em Enviar no formulário oficial.</p>
+  </main>
+
+  <main id="other-club" hidden>
+    <p class="brand">Camélia Café · Doces &amp; Cookies</p>
+    <h1>Inscrições dos clubes</h1>
+    <p class="lead">Escolha um clube na página inicial para acessar o formulário de inscrição.</p>
+    <div class="actions"><a class="wood-sign" href="./index.html">Voltar ao site</a></div>
+  </main>
+
+  <script>
+    const crochetUrl = "https://docs.google.com/forms/d/e/1FAIpQLScvr13WYVuOFfNcv8l1pKEV1CQk8buuv8ilkaeNMuCqXnTP1Q/viewform";
+    const bookUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfZU6EX71qYx2avgDToqkghT0X9UavymcFyoJQsuBAO-PRa7g/viewform";
+    const club = new URLSearchParams(window.location.search).get("clube");
+    const isCrochet = club === "croche";
+    const isBook = club === "livro";
+    document.getElementById("crochet-form").hidden = !isCrochet;
+    document.getElementById("book-form").hidden = !isBook;
+    document.getElementById("other-club").hidden = isCrochet || isBook;
+
+    function continueToGoogleForm(form, url) {
+      const answers = new URLSearchParams({ usp: "pp_url" });
+      new FormData(form).forEach((value, key) => answers.append(key, String(value).trim()));
+      window.location.assign(`${url}?${answers.toString()}`);
+    }
+
+    if (isCrochet) {
+      document.getElementById("crochet-signup").addEventListener("submit", (event) => {
+        event.preventDefault();
+        continueToGoogleForm(event.currentTarget, crochetUrl);
+      });
+    }
+
+    if (isBook) {
+      const form = document.getElementById("book-signup");
+      const genreChoices = [...form.querySelectorAll('input[name="entry.929427227"]')];
+      const genreError = document.getElementById("book-genre-error");
+      genreChoices.forEach((choice) => choice.addEventListener("change", () => { genreError.hidden = true; }));
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!genreChoices.some((choice) => choice.checked)) {
+          genreError.hidden = false;
+          genreChoices[0].focus();
+          return;
+        }
+        continueToGoogleForm(form, bookUrl);
+      });
+    }
+  </script>
+</body>
+</html>
