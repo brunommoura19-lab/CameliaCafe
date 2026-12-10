@@ -107,6 +107,32 @@
     <p class="footer-note">Ao clicar em Continuar, seus dados serão enviados ao Google como respostas pré-preenchidas. A inscrição só será registrada quando você revisar e tocar em Enviar no formulário oficial.</p>
   </main>
 
+  <main id="mystery-form" hidden>
+    <p class="brand">Camélia Café · Doces &amp; Cookies</p>
+    <h1>Café com Mistério 🔎</h1>
+    <p class="lead">Que bom que você quer participar do Café com Mistério! Neste encontro, discutimos casos misteriosos cheios de pontas soltas, reunimos pistas e trocamos ideias enquanto tomamos um cafezinho. Veja como funciona:</p>
+    <section class="details" aria-labelledby="mystery-details-title">
+      <h2 id="mystery-details-title">Antes de se inscrever</h2>
+      <ul>
+        <li>Usamos um grupo no WhatsApp para discutir os casos e compartilhar fontes de informação.</li>
+        <li>Os encontros acontecem às 19h na Camélia; as datas são combinadas nos grupos.</li>
+        <li>São <strong>12 vagas por encontro</strong>. Enviamos uma lista de presença antes de cada data; confirme sua vaga somente se tiver certeza de que poderá comparecer.</li>
+        <li>Não há taxa de participação. É exigido o mínimo de <strong>R$ 20,00 em consumo</strong> durante os encontros.</li>
+      </ul>
+      <p>Com vagas disponíveis, entraremos em contato pelo Instagram para confirmar sua participação 🔎</p>
+    </section>
+    <h2 class="form-title">Conte um pouquinho sobre você</h2>
+    <p class="required-note">* Campos obrigatórios</p>
+    <form id="mystery-signup">
+      <div class="field"><label for="mystery-name">📌 Seu nome *</label><input id="mystery-name" name="entry.402251577" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="mystery-instagram">🗃 Seu @ no Instagram *</label><input id="mystery-instagram" name="entry.1590223368" type="text" autocomplete="off" required></div>
+      <div class="field"><label for="mystery-whatsapp">☎️ Seu número do WhatsApp *</label><input id="mystery-whatsapp" name="entry.1493436249" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <fieldset class="field"><legend>Fez a leitura das informações e concorda com os requisitos? *</legend><label class="option"><input type="radio" name="entry.872422332" value="Sim" required><span>Sim</span></label></fieldset>
+      <p class="note">Ao continuar, abriremos o formulário oficial do Google com suas respostas preenchidas. Confira tudo e toque em <strong>Enviar</strong> lá para concluir sua inscrição.</p>
+      <div class="actions"><button class="wood-sign" type="submit">Continuar para inscrição</button><a class="back" href="./index.html">Voltar ao site</a></div>
+    </form>
+    <p class="footer-note">Ao clicar em Continuar, seus dados serão preparados para o Google. Sua inscrição só será registrada quando você revisar e tocar em Enviar no formulário oficial.</p>
+  </main>
   <main id="other-club" hidden>
     <p class="brand">Camélia Café · Doces &amp; Cookies</p>
     <h1>Inscrições dos clubes</h1>
@@ -117,12 +143,15 @@
   <script>
     const crochetUrl = "https://docs.google.com/forms/d/e/1FAIpQLScvr13WYVuOFfNcv8l1pKEV1CQk8buuv8ilkaeNMuCqXnTP1Q/viewform";
     const bookUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfZU6EX71qYx2avgDToqkghT0X9UavymcFyoJQsuBAO-PRa7g/viewform";
+    const mysteryUrl = "https://docs.google.com/forms/d/e/1FAIpQLScFZlC-tiYTGpUPTVvIdGcZggc7h6i0jaWMREelPyTc44m7rQ/viewform";
     const club = new URLSearchParams(window.location.search).get("clube");
     const isCrochet = club === "croche";
     const isBook = club === "livro";
+    const isMystery = club === "misterio";
     document.getElementById("crochet-form").hidden = !isCrochet;
     document.getElementById("book-form").hidden = !isBook;
-    document.getElementById("other-club").hidden = isCrochet || isBook;
+    document.getElementById("mystery-form").hidden = !isMystery;
+    document.getElementById("other-club").hidden = isCrochet || isBook || isMystery;
 
     function continueToGoogleForm(form, url) {
       const answers = new URLSearchParams({ usp: "pp_url" });
@@ -150,6 +179,12 @@
           return;
         }
         continueToGoogleForm(form, bookUrl);
+      });
+    }
+    if (isMystery) {
+      document.getElementById("mystery-signup").addEventListener("submit", (event) => {
+        event.preventDefault();
+        continueToGoogleForm(event.currentTarget, mysteryUrl);
       });
     }
   </script>
